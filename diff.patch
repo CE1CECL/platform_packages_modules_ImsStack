@@ -1,0 +1,32 @@
+diff --git a/tests/ImsStackTest/java/Android.bp b/tests/ImsStackTest/java/Android.bp
+index a93b4a285..309aeb17e 100644
+--- a/tests/ImsStackTest/java/Android.bp
++++ b/tests/ImsStackTest/java/Android.bp
+@@ -42,8 +42,8 @@ android_test {
+         "truth",
+     ],
+     libs: [
+-        "android.test.base",
+-        "android.test.runner",
++        "android.test.base.stubs.system",
++        "android.test.runner.stubs.system",
+     ],
+     test_suites: ["general-tests"],
+ }
+diff --git a/tests/java/Android.bp b/tests/java/Android.bp
+index 8db999033..5bf9b3ad9 100644
+--- a/tests/java/Android.bp
++++ b/tests/java/Android.bp
+@@ -29,9 +29,9 @@ android_test {
+         "src/**/*.java",
+     ],
+     libs: [
+-        "android.test.base",
+-        "android.test.mock",
+-        "android.test.runner",
++        "android.test.base.stubs.system",
++        "android.test.mock.stubs.system",
++        "android.test.runner.stubs.system",
+         "ims-common",
+         "telephony-common",
+     ],
